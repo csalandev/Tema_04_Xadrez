@@ -1,4 +1,4 @@
-# Super Trunfo Países - Movimentação de Peças (Tema 4)
+# Xadrez - Movimentação de Peças (Tema 4)
 
 Este módulo final do projeto simula a lógica de movimentação de peças de xadrez, aplicando conceitos avançados de estruturas de repetição e recursividade.
 
